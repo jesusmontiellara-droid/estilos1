@@ -1,0 +1,21 @@
+ h1{color: darkred;
+text-align: center;
+}
+body{background-color: black;
+
+}
+
+h2{font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 18px;
+color: darkred;}
+
+strong{
+    color:goldenrod;
+}
+em{color: goldenrod;
+
+}
+
+p{color: darkred;
+
+}
